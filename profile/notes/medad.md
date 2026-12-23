@@ -25,4 +25,15 @@ I used lazy loading, configured the Vite and Nginx deployment to pick up the sit
 
 </details>
 
+## Technology stack
+
+| Area | Technologies and techniques |
+| --- | --- |
+| Web client | JavaScript, Vite, Zustand, lazy loading, AbortController, timer cleanup |
+| Session security | Burp Suite, HTTP cookies, Set-Cookie, Cache-Control, Clear-Site-Data |
+| Content and indexing | Content Security Policy (CSP), structured data, X-Robots-Tag, robots.txt, sitemap.xml |
+| Delivery and routing | Nginx, Docker, runtime site URL configuration, UUID validation, HTTP 404 responses |
+| Performance and reliability | Core Web Vitals, browser memory and network profiling, Redis rate limiting |
+| Development workflow | Antigravity IDE, Claude Sonnet for repository analysis, Gemini Flash for implementation tasks |
+
 [Next note · Elno5ba →](./elno5ba.md)

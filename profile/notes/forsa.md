@@ -20,4 +20,15 @@ Use two test accounts on the same device. After switching accounts, check the re
 
 This separates two checks that are easy to confuse. Signing out ends an app session. Removing the old notification registration changes where future messages are sent.
 
+## Technology stack
+
+| Area | Technologies and techniques |
+| --- | --- |
+| Mobile client | Flutter, Dart, Riverpod, StateNotifier |
+| Identity and data | Supabase Flutter SDK, Supabase Auth, JWT sessions, PostgreSQL, Supabase Storage |
+| Database access | Row-level security (RLS), SQL views for public profile data, database functions via Supabase RPC |
+| Device state | SharedPreferences for onboarding, flutter_dotenv for environment configuration |
+| Notifications | Firebase Cloud Messaging (FCM), device token registration and removal |
+| Quality assurance | Dart static analysis, Flutter unit tests, Mocktail |
+
 [Back to the profile →](https://github.com/ShazlyYousef)
